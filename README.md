@@ -9,9 +9,9 @@
 </p>
 
 <p align="center">
-  <a href="https://xdr.ooo/products/stellar-data-exporter">Product Page</a> ·
-  <a href="https://xdr.ooo/products/stellar-data-exporter-guide">User Guide</a> ·
-  <a href="https://github.com/xdr-labs/stellar-data-exporter/issues">Issues</a>
+  <a href="https://isoc.ooo/products/stellar-data-exporter">Product Page</a> ·
+  <a href="https://isoc.ooo/products/stellar-data-exporter-guide">User Guide</a> ·
+  <a href="https://github.com/isoc-labs/stellar-data-exporter/issues">Issues</a>
 </p>
 
 <p align="center">
@@ -66,7 +66,7 @@ flowchart LR
 9. If the matched count is large, review the performance warning and explicitly confirm before the export starts. Choosing **Go back and refine** unlocks the settings without creating a job.
 10. While the job runs, the Export Summary stays frozen to the job snapshot and progress shows current/expected records plus percentage. The same browser session reconnects to an active job after refresh and keeps the settings locked until the job completes, fails, or is cancelled.
 
-For the full operator walkthrough, see the **[Stellar Data Exporter User Guide](https://xdr.ooo/products/stellar-data-exporter-guide)**.
+For the full operator walkthrough, see the **[Stellar Data Exporter User Guide](https://isoc.ooo/products/stellar-data-exporter-guide)**.
 
 ## Credential types
 
@@ -89,7 +89,7 @@ Requirements:
 From a source checkout:
 
 ```bash
-git clone https://github.com/xdr-labs/stellar-data-exporter.git
+git clone https://github.com/isoc-labs/stellar-data-exporter.git
 cd stellar-data-exporter
 
 uv sync --frozen
@@ -212,10 +212,10 @@ For production-oriented Nginx/systemd guidance, see [docs/PRODUCTION.md](docs/PR
 
 ## Documentation
 
-- **Product page:** https://xdr.ooo/products/stellar-data-exporter
-- **User guide:** https://xdr.ooo/products/stellar-data-exporter-guide
+- **Product page:** https://isoc.ooo/products/stellar-data-exporter
+- **User guide:** https://isoc.ooo/products/stellar-data-exporter-guide
 - **Production deployment:** [docs/PRODUCTION.md](docs/PRODUCTION.md)
-- **Source:** https://github.com/xdr-labs/stellar-data-exporter
+- **Source:** https://github.com/isoc-labs/stellar-data-exporter
 
 ## Development
 
